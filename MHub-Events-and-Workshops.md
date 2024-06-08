@@ -1,0 +1,3 @@
+This year, at the [41st Project Week](https://projectweek.na-mic.org/PW41_2024_MIT/) held in Boston from 24th to 28th of June 2024, we will guide you through the MHub contribution process to help you make your models easy-to-use and reproducible with a standardized I/O.
+
+Read more about the MHub [Contributors Workshop @ PW41](https://github.com/MHubAI/models/wiki/MHub-Contributors-Workshop-@-PW41) and join us in-person or online (free).
